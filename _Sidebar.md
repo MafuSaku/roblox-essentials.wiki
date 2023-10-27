@@ -1,3 +1,4 @@
+**ESSENTIALS WIKI**
 - [Home](https://github.com/MafuSaku/roblox-essentials/wiki)
 - [Essentials Guide](https://github.com/MafuSaku/roblox-essentials/wiki/Essentials)
   - [How To Install Essentials](https://github.com/MafuSaku/roblox-essentials/wiki/Essentials#how-to-install-essentials)
