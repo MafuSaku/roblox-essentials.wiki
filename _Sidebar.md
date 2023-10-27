@@ -1,1 +1,4 @@
-Test
+- [Home](https://github.com/MafuSaku/roblox-essentials/wiki)
+- [Essentials Guide](https://github.com/MafuSaku/roblox-essentials/wiki/Essentials)
+- [Function List](https://github.com/MafuSaku/roblox-essentials/wiki/Functions)
+  - [General Module](https://github.com/MafuSaku/roblox-essentials/wiki/Functions:-General)
